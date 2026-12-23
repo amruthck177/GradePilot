@@ -11,3 +11,6 @@ __pycache__/
 node_modules/
 .openai/
 *.log
+
+/GradePilot_Source.zip
+/extracted/
