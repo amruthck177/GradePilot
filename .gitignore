@@ -1,0 +1,13 @@
+data/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pdf
+*.sqlite3
+*.db
+.env
+.env.*
+node_modules/
+.openai/
+*.log
